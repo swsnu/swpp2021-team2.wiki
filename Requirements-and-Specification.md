@@ -10,8 +10,19 @@ Whether you are planning for a short break in between your business trip or for 
 Rev. 1.0 2021-10-07 - initial version
 
 ## Customer
-Anyone wanting to travel safely and efficiently during the pandemic
-The system would be used by guests, who utilizes the app to find places and plan for their trip
+For travelers and explorers who…
+* Need help creating a travel plan
+* Struggle with making an itinerary
+* Want to travel safely and efficiently during the pandemic
+
+## Competitive Landscape
+* Airbnb
+* Expedia
+* Trip Advisor
+
+## User Stories
+
+## User Interface Requirements
 
 ## Competitive Landscape
 * Airbnb
