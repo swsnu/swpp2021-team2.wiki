@@ -23,12 +23,3 @@ For travelers and explorers who…
 ## User Stories
 
 ## User Interface Requirements
-
-## Competitive Landscape
-* Airbnb
-* Expedia
-* Trip Advisor
-
-## User Stories
-
-## User Interface Requirements
