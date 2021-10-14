@@ -66,8 +66,8 @@ Notably,
 * Preconditions:
   * The user is not already logged in
 * Scenario:
-1. The standard user input their login informations and click the confirm button
-2. The system confirms the authentification
+1. The user inputs their login informations and click the confirm button
+2. The system confirms the authentication
 * Exceptions:
   * 2.a. One of the login information is incorrect
     * The system tells the user that one of the input is invalid, then go back to step 1
@@ -80,8 +80,8 @@ Notably,
 * Preconditions:
   * The user must be connected
 * Scenario:
-1. The user choose a location and a period
-2. The user choose a type of travel (leisure, very active...)
+1. The user chooses a location and a period
+2. The user chooses a type of travel (leisure, very active...)
 3. The system confirms the informations and make a list of suggested places
 4. The system generates a random itinerary based on that list of suggested places
 5. The system presents a list of places that might interest the user but was not included in the itinerary to the user
@@ -91,22 +91,114 @@ Notably,
   * 3.b The type of travel is incorrect
     * The system informs the user of that issue, then go back to step 2
 * Acceptance Tests:
-  * Check if the location and period is correctly sent
-  * Check if the type of travel is correctly sent
-  * Check if the system properly take a list of suggested places
-  * Check if the system properly make a random itinerary
+  * Checks if the location and period is correctly sent
+  * Checks if the type of travel is correctly sent
+  * Checks if the system properly take a list of suggested places
+  * Checks if the system properly make a random itinerary
 
-### Feature 4. Add a place to the trip (Sprint X)
+### Feature 4. Favorite the itinerary (Sprint 3)
 * Primary Actor: Standard User
 * Preconditions:
   * The user must be connected
-  * The user has correctly filled their preferences and travel informations
+  * The user is on a generated itinerary
 * Scenario:
-1. 
+1. The user clicks the favorite button
+2. The system saves it to their favorited itineraries
 * Exceptions:
-  * stepNumber and what went wrong
-    * What it should do to correct the issue
 * Acceptance Tests:
-  * Test
+  * Checks if the system properly saves the itinerary
+
+### Feature 5. Delete an itinerary (Sprint 3)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user must be connected
+  * The user must have at least one favorited itinerary
+* Scenario:
+1. The user clicks the delete button
+2. The system asks if the user is sure of their choice
+3. The user confirms their choice
+4. The system deletes it from their favorited itineraries
+* Exceptions:
+  * 3.a. The user instead clicks the cancel button or quits without confirming
+    * The itinerary should not be deleted, then the user stays on their favorited page
+* Acceptance Tests:
+  * Checks if the system properly deletes the itinerary
+  * Checks if the system does not delete the itinerary if the user cancels
+
+### Feature 6. Add a place to the itinerary (Sprint 4)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user must be connected
+  * The user is on a generated itinerary
+* Scenario:
+1. The user drags a place from a list of suggested places
+2. The user drops it to the itinerary
+3. The system adds it to the itinerary and modify its informations
+4. The user clicks the confirm button
+5. The systems confirms the changes and saves the modifications
+* Exceptions:
+  * 2.a. The user does not drop the place at a correct location
+    * Nothing should happen, then go back to step 1
+  * 4.a. The user instead clicks the cancel button or quits without confirming
+    * The itinerary should not change, then the user gets redirected to the main page
+* Acceptance Tests:
+  * Checks if the modified itinerary is properly saved
+  * Checks if the itinerary is not changed if the user cancels
+
+### Feature 7. Delete a place from the itinerary (Sprint 4)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user must be connected
+  * The user is on a generated itinerary
+* Scenario:
+1. The user drags a place from the itinerary
+2. The user drops it to a trash
+3. The system deletes it from the itinerary and modify its informations
+4. The user clicks the confirm button
+5. The systems confirms the changes and saves the modifications
+* Exceptions:
+  * 2.a. The user does not drop the place at a correct location
+    * Nothing should happen, then go back to step 1
+  * 4.a. The user instead clicks the cancel button or quits without confirming
+    * The itinerary should not change, then the user gets redirected to the main page
+* Acceptance Tests:
+  * Checks if the modified itinerary is properly saved
+  * Checks if the itinerary is not changed in case of cancelling
+
+### Feature 8. See social distancing levels (Sprint 5)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user must be connected
+  * The user must have a generated itinerary
+* Scenario:
+1. The user clicks on one of their itinerary
+2. The system pulls the correct locations of the places of the itinerary
+3. The system pulls the corresponding social distancing levels
+4. The system shows the social distancing levels to the user
+* Exceptions:
+  * 3.a. The system can not find informations on the social distancing levels
+    * The sytem should warn the user that they did not find the safety guidelines and suggest them to look for them
+* Acceptance Tests:
+  * Checks if the system properly shows the safety guidelines if they are found
+  * Checks if the system properly shows the warning if it's not found
+
+### Feature 9. Chatbot (Sprint 5)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user must be connected
+* Scenario:
+1. The user types in the chatbox for recommendations
+2. The user clicks the send button
+3. The chatbot searches for keywords in the message that was sent
+4. The chatbot gives recommended places based on the message sent by the user
+* Exceptions:
+  * 3.a. The chatbot fails to find keywords in the message
+    * The chatbot should ask the user to reformulate their question
+  * 4.a. The chatbot does not find places matching the user needs
+    * The chatbot should state that they could not find a place suitable to the user
+* Acceptance Tests:
+  * Checks if the message is properly sent
+  * Checks if the chatbot gives correct suggestions (e.g. if the user ask for recommendations in Seoul, they should not get recommendations in the US)
+  * Checks if the chatbot properly shows exceptions messages
 
 ## User Interface Requirements
