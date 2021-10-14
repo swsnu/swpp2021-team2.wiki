@@ -16,9 +16,12 @@ For travelers and explorers who…
 * Want to travel safely and efficiently during the pandemic
 
 ## Competitive Landscape
-* Airbnb
-* Expedia
-* Trip Advisor
+There are three other companies that we have identified as competitors: _Airbnb_, _Expedia_, and _Trip Advisor_
+<br>
+While all the websites aid in planning for travel, Smart Travel differs from this by...
+* Generating an editable itinerary for the user
+* Providing information on social distancing levels
+* Including a chatbot to provide guidance for the user
 
 ## User Stories
 
