@@ -43,7 +43,7 @@ Notably,
 * Scenario:
 1. 
 * Exceptions:
-  * stepNumber
+  * stepNumber and what went wrong
     * What it should do to correct the issue
 * Acceptance Tests:
   * Test
@@ -52,8 +52,8 @@ Notably,
 * Primary Actor: Anonymous User
 * Preconditions:
 * Scenario:
-1. The anonymous user fills in its username, password and email and click the confirm button
-2. The system validates the input, creates a new account and informs the user that the sign up process is done
+1. The anonymous user fills in their username, password and email and click the confirm button
+2. The system confirms the input, creates a new account and informs the user that the sign up process is done
 * Exceptions:
   * 2.a. One of the input is invalid
     * The system tells the user that the corresponding input is invalid, then go back to step 1
@@ -62,13 +62,49 @@ Notably,
   * Checks if the valid input is properly stored
 
 ### Feature 2. Logging in (Sprint 2)
-* Primary Actor: 
+* Primary Actor: Standard User
 * Preconditions:
-  * Pre
+  * The user is not already logged in
+* Scenario:
+1. The standard user input their login informations and click the confirm button
+2. The system confirms the authentification
+* Exceptions:
+  * 2.a. One of the login information is incorrect
+    * The system tells the user that one of the input is invalid, then go back to step 1
+* Acceptance Tests:
+  * Checks if the login worked
+  * Checks if the user is correctly redirected
+
+### Feature 3. Generate an itinerary (Sprint 3)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user must be connected
+* Scenario:
+1. The user choose a location and a period
+2. The user choose a type of travel (leisure, very active...)
+3. The system confirms the informations and make a list of suggested places
+4. The system generates a random itinerary based on that list of suggested places
+5. The system presents a list of places that might interest the user but was not included in the itinerary to the user
+* Exceptions:
+  * 3.a The location or the period is incorrect
+    * The system informs the user of that issue, then go back to step 1
+  * 3.b The type of travel is incorrect
+    * The system informs the user of that issue, then go back to step 2
+* Acceptance Tests:
+  * Check if the location and period is correctly sent
+  * Check if the type of travel is correctly sent
+  * Check if the system properly take a list of suggested places
+  * Check if the system properly make a random itinerary
+
+### Feature 4. Add a place to the trip (Sprint X)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user must be connected
+  * The user has correctly filled their preferences and travel informations
 * Scenario:
 1. 
 * Exceptions:
-  * stepNumber
+  * stepNumber and what went wrong
     * What it should do to correct the issue
 * Acceptance Tests:
   * Test
