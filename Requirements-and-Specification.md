@@ -36,18 +36,6 @@ Notably,
 
 ## User Stories
 
-### Feature X. Name (Sprint X)
-* Primary Actor:
-* Preconditions:
-  * Pre
-* Scenario:
-1. 
-* Exceptions:
-  * stepNumber and what went wrong
-    * What it should do to correct the issue
-* Acceptance Tests:
-  * Test
-
 ### Feature 1. Signing up (Sprint 2)
 * Primary Actor: Anonymous User
 * Preconditions:
