@@ -26,7 +26,14 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
 * Including a chatbot to provide guidance for the user
 <br>
 
-Notably,
+* Airbnb
+  * Provides information for finding housing
+  * Has a review system for both hosts and users
+  * Does not have a page dedicated to travel planning
+* Expedia
+  * Allows one to search for flight tickets, hotel stays, and car rentals
+  * Can be purchased in a package or separately
+  * Does not have a space to search for or organize activities
 * TripAdvisor
   * Provides a lot of information regarding lodgings, restaurants and activities
   * Has a huge customer base which gives a lot of feedback and information on travel experiences
