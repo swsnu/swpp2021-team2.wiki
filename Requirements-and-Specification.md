@@ -2,6 +2,7 @@
 Requirements and Specification Document
 <br>
 10/07/2021, version 1.0
+10/30/2021, version 2.0
 
 ## Project Abstract
 Whether you are planning for a short break in between your business trip or for a month long backpacking trip across the country, planning a trip is never easy. Especially with the breakout of the worldwide pandemic, COVID-19. It has become even more difficult to travel without worrying about safety. It can also be confusing and overwhelming to find the most recent information regarding regulations before traveling internationally. Not only this, but the process of planning for a trip becomes stressful when you just want to pack your bags and leave. In order to provide a more efficient process, we suggest using Smart Travel, an application that plans a trip for the user by generating an editable itinerary without the stress and hassle. The user simply enters information such as location, type of travel, number of days, and number of people. Then, Smart Travel uses the given data to create an itinerary for the number of days. There is also an easy to use drag-and-drop feature, so the user can customize locations to their likings by adding or deleting parts of the itinerary. In addition, there are other features such as social distancing levels for different countries and a chatbot to provide personalized guidance.
@@ -198,3 +199,25 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
 
 ## User Interface Requirements
 ![Sprint1 UI](https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/Sprint1%20UI.png)
+
+### Login Page:
+This is the first page every user arrives at. If a user is not connected, then they have to log in on this page.
+If a user does not have login information, then they can click on the sign up link to go to the SignUp Page. Otherwise they can enter their login information (username + password) in the corresponding boxes and connect.
+
+### SignUp Page:
+This is the page where a user can make an account for the website. They need to enter an username, a password, confirm their password and their email. Once done, they confirm and should they have correctly entered their information, the account will be created.
+
+### Selection Page:
+If a user clicks on the “Get Started” button on the previous two pages, they will be redirected to this page.
+Here an user can select their destination, select their preferred type of travel and the dates of the trip. This is a mandatory step before generating an itinerary. Once they have chosen the details of their trip and confirm, it will redirect them to the Itinerary page.
+
+### Itinerary Page:
+This is where a user will have their itinerary generated and displayed.
+If it’s a newly generated itinerary, it will take the information chosen during the Selection page.
+If the user arrived at this page from the Favorites page, it will display whatever itinerary they have selected.
+At the side of the page, it will also display other suggestions/recommendations. The user can drag and drop whatever recommended activities they want from this list. Also, a user can delete an activity from their itinerary with the same drag and drop feature.
+A user can save the currently displayed itinerary if they are satisfied with it.
+
+### Favorites Page:
+This is the page where the favorite itineraries of the user are stored. The user can select one of their favorite itineraries to modify them. It will redirect the user to the Itinerary page.
+They can also simply delete an itinerary.
