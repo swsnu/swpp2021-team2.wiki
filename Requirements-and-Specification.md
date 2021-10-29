@@ -1,9 +1,8 @@
 # Smart Travel
 Requirements and Specification Document
 <br>
-10/07/2021, version 1.0
-<br>
-10/30/2021, version 2.0
+* 10/07/2021, version 1.0
+* 10/30/2021, version 2.0
   * Added explanation for each pages in the UI Requirements section
 
 ## Project Abstract
