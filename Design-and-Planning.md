@@ -5,21 +5,57 @@ Design and Planning Document
 
 ## System Architecture
 <img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/System%20Architecture.png" width="55%" height="55%">
-<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/UML%20Diagram.png" width="30%" height="30%">
 
 ## Document Revision History
 Rev. 1.0 2021-10-30 - initial version
 
 ## Design Details
+### Model
+<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/UML%20Diagram.png" width="30%" height="30%">
+
+### View
+1. `Login page (/login/)`
+   * logging in with the user account
+   * If a user clicks ‘Log in’ button -> moves to 2. Selection page
+
+2. `Header`
+   * Header block will always be on the top of the page.
+   * clicks logo or 'login' or home -> Redirect to home page
+   * clicks 'Itinerary' -> Redirect to the selection page
+   * clicks 'Favoties' -> Redirect to favorites page
+
+3. `Home (/login/)`
+   * clicks 'Get Started' -> Redirect to the selection page
+
+4. `Select (/select/)`
+   * search destination
+   * choose type of travel
+   * choose start date
+   * choose end date
+   * clicks 'Generate Itinerary' -> Redirect to the itinerary page
+
+5. `Itinerary (/itinerary/:itinerary_id/)`
+   * view start and end date
+   * view location and description
+   * drag location 
+   * drop location in itinerary list
+   * delete location
+   * view other activities
+   * drag other activities
+   * drop other acitivites to itinerary list
+
+6. `Favorites (/favorites/)`
+   * view saved locations
+   * delete saved location
+   * view recommendations
 
 ### Backend Design
 | API                    | GET | POST | PUT | DELETE |
 |------------------------|-----|------|-----|--------|
-| `/api/login/`              | X | Log in | X | X |
-| `/api/logout/`             | Log out | X | X | X |
-| `/api/select/`             | Get location list | Create new itinerary | X | X |
-| `/api/itinerary/:itinerary_id/`         | Get specified itinerary and itinerary list | X | Edit specified itinerary | Delete specified itinerary |
-| `/api/favorites/`         | Get itinerary list | X | Edit itinerary list | Delete specified itinerary |
+| `/api/login/`                   | X | Log in | X | X |
+| `/api/select/`                  | Get location list | Create new itinerary | X | X |
+| `/api/itinerary/:itinerary_id/` | Get specified itinerary and itinerary list | X | Edit specified itinerary | Delete specified itinerary |
+| `/api/favorites/`               | Get itinerary list | X | Edit itinerary list | Delete specified itinerary |
 
 ## Implementation Plan
 ### Risk discussion:
