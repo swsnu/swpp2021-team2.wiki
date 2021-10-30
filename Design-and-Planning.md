@@ -1,18 +1,56 @@
 # Smart Travel
 Design and Planning Document
 <br>
-10/26/2021, version 1.0
+10/30/2021, version 1.0
 
 ## System Architecture
-![System Architecture](https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/System%20Architecture.png)
+<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/System%20Architecture.png" width="55%" height="55%">
+<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/UML%20Diagram.png" width="30%" height="30%">
 
 ## Document Revision History
-Rev. 1.0 2021-10-07 - initial version
+Rev. 1.0 2021-10-30 - initial version
 
 ## Design Details
 
+### Backend Design
+| API                    | GET | POST | PUT | DELETE |
+|------------------------|-----|------|-----|--------|
+| `/api/login/`              | X | Log in | X | X |
+| `/api/logout/`             | Log out | X | X | X |
+| `/api/select/`             | Get location list | Create new itinerary | X | X |
+| `/api/itinerary/:itinerary_id/`         | Get specified itinerary and itinerary list | X | Edit specified itinerary | Delete specified itinerary |
+| `/api/favorites/`         | Get itinerary list | X | Edit itinerary list | Delete specified itinerary |
+
 ## Implementation Plan
+### Risk discussion:
+* The biggest risk is the story “Generate an itinerary”. This is the main feature of the project and a lot of other stories are dependent on this one. This is why we are going to focus a lot of effort and time early on this feature. Also, given the TA feedback, we decided to break down the user story into multiple ones so it can be more precise and detailed. It will also better pinpoint what may block in case of difficulties.
+* While the stories “See social distancing levels” and “Chatbot” are not dependent on others stories, we have to make sure that when implemented they will not break the other features. However, most of the app will work without these two features. This is why we will make sure the other stories are fully functional before working on them. It will be better to implement as early as possible naturally, but because they can be implemented “on top” of the others, they can be done after the core functionalities.
 
 ## User Stories
+| Story                  | Difficulty (1-5) | Time (days) | Dependencies | Sprint | Division |
+|------------------------|------------------|-------------|--------------|--------|----------|
+| Logging in                          | 2 | 2 | none | 3 | Ellen |
+| Use API to get information          | 3 | 5 | Logging in | 3 | Ellen, Jennie, Teddy |
+| Generate an itinerary               | 5 | 5 | Logging in | 3 | Ellen, Jennie, Teddy |
+| Display a list of suggested places  | 4 | 4 | Generate an itinerary | 3 | Jennie |
+| Favorite the itinerary              | 1 | 2 | Generate an itinerary | 4 | Teddy |
+| Delete an itinerary                 | 1 | 2 | Generate an itinerary | 4 | Ellen |
+| Add a place to the itinerary        | 4 | 5 | Generate an itinerary, Display a list of suggested places | 4 | Ellen, Jennie |
+| Delete a place from the itinerary   | 4 | 5 | Generate an itinerary, Display a list of suggested places | 4 | Jennie, Teddy |
+| See social distancing levels        | 5 | 2 | none | 5 | Ellen, Teddy |
+| Chatbot                             | 5 | 2 | none | 5 | Jennie |
 
 ## Testing Plan
+We will test in an automated manner with the tools presented in class and practice sessions.
+
+### Unit Testing
+We will test every component, reducers and models. We aim for 80% coverage. We will mock external connections (to database, requests…)
+Frontend: Jest
+Backend: pytest
+
+### Functional Testing
+We will test all the apis with pytest-django. We will follow the simple use cases to cover the project. Models will be mocked.
+pytest will be used as well and on top of that, pytest-cov, will be used to check coverage.
+
+### Acceptance and Integration Testing
+For continuous integration, we will use Travis CI.
