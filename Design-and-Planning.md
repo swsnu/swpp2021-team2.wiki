@@ -4,14 +4,14 @@ Design and Planning Document
 10/30/2021, version 1.0
 
 ## System Architecture
-<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/System%20Architecture.png" width="55%" height="55%">
+<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/System%20Architecture.png" width="50%" height="50%">
 
 ## Document Revision History
 Rev. 1.0 2021-10-30 - initial version
 
 ## Design Details
 ### Model
-<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/UML%20Diagram.png" width="30%" height="30%">
+<img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/UML%20Diagram.png" width="50%" height="50%">
 
 ### View
 1. `Login page (/login/)`
