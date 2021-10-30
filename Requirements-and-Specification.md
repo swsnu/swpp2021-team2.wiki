@@ -1,15 +1,16 @@
 # Smart Travel
 Requirements and Specification Document
 <br>
-* 10/07/2021, version 1.0
-* 10/30/2021, version 2.0
-  * Added explanation for each pages in the UI Requirements section
+10/30/2021, version 1.1
 
 ## Project Abstract
 Whether you are planning for a short break in between your business trip or for a month long backpacking trip across the country, planning a trip is never easy. Especially with the breakout of the worldwide pandemic, COVID-19. It has become even more difficult to travel without worrying about safety. It can also be confusing and overwhelming to find the most recent information regarding regulations before traveling internationally. Not only this, but the process of planning for a trip becomes stressful when you just want to pack your bags and leave. In order to provide a more efficient process, we suggest using Smart Travel, an application that plans a trip for the user by generating an editable itinerary without the stress and hassle. The user simply enters information such as location, type of travel, number of days, and number of people. Then, Smart Travel uses the given data to create an itinerary for the number of days. There is also an easy to use drag-and-drop feature, so the user can customize locations to their likings by adding or deleting parts of the itinerary. In addition, there are other features such as social distancing levels for different countries and a chatbot to provide personalized guidance.
 
 ## Document Revision History
-Rev. 1.0 2021-10-07 - initial version
+* Rev. 1.0 2021-10-07 - initial version
+* Rev. 1.1 2021-10-30 - revised version
+  * Added explanation for each pages in the UI Requirements section
+  * Break itinerary generation into parts and move login to sprint 3
 
 ## Customer
 For travelers and explorers who…
@@ -45,20 +46,7 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
 
 ## User Stories
 
-### Feature 1. Signing up (Sprint 2)
-* Primary Actor: Anonymous User
-* Preconditions:
-* Scenario:
-1. The anonymous user fills in their username, password and email and click the confirm button
-2. The system confirms the input, creates a new account and informs the user that the sign up process is done
-* Exceptions:
-  * 2.a. One of the input is invalid
-    * The system tells the user that the corresponding input is invalid, then go back to step 1
-* Acceptance Tests:
-  * Checks if the input is invalid and properly sends an alert in that case
-  * Checks if the valid input is properly stored
-
-### Feature 2. Logging in (Sprint 2)
+### Feature 1. Logging in (Sprint 3)
 * Primary Actor: Standard User
 * Preconditions:
   * The user is not already logged in
@@ -71,6 +59,19 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
 * Acceptance Tests:
   * Checks if the login worked
   * Checks if the user is correctly redirected
+
+### Feature 2. Viewing locations (Sprint 3)
+* Primary Actor: Standard User
+* Preconditions:
+* Scenario:
+1. The anonymous user fills in the destination of their choice
+2. The system outputs locations at the destination along with the type of travel for each
+* Exceptions:
+  * 2.a. The location is input is invalid
+    * The system tells the user that the corresponding input is invalid, then go back to step 1
+* Acceptance Tests:
+  * Checks if the input is invalid and properly sends an alert in that case
+  * Checks if the valid input generates locations along with the travel type
 
 ### Feature 3. Generate an itinerary (Sprint 3)
 * Primary Actor: Standard User
