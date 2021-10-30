@@ -58,11 +58,11 @@ Rev. 1.0 2021-10-30 - initial version
 | `/api/favorites/`               | Get itinerary list | X | Edit itinerary list | Delete specified itinerary |
 
 ## Implementation Plan
-### Risk discussion:
-* The biggest risk is the story “Generate an itinerary”. This is the main feature of the project and a lot of other stories are dependent on this one. This is why we are going to focus a lot of effort and time early on this feature. Also, given the TA feedback, we decided to break down the user story into multiple ones so it can be more precise and detailed. It will also better pinpoint what may block in case of difficulties.
-* While the stories “See social distancing levels” and “Chatbot” are not dependent on others stories, we have to make sure that when implemented they will not break the other features. However, most of the app will work without these two features. This is why we will make sure the other stories are fully functional before working on them. It will be better to implement as early as possible naturally, but because they can be implemented “on top” of the others, they can be done after the core functionalities.
+* The generation of an itinerary is a pivotal point for the project. This is why we want to implement it as early as possible. This is the very basic functionality for making this application. After that, we plan on implementing the possibilities of modifying the itineraries. This is when the Favorites Page will be needed.
 
-## User Stories
+* The social distancing levels and chatbot are the innovative and original aspects of the projects. This is what will separate the project from the other trips generating applications. We want to implement them as early as possible (as it will be discussed in the risk discussion section), but we have to make sure that everything else works before it. This is why these functionalities come later in the project.
+
+### User Stories
 | Story                  | Difficulty (1-5) | Time (days) | Dependencies | Sprint | Division |
 |------------------------|------------------|-------------|--------------|--------|----------|
 | Logging in                          | 2 | 2 | none | 3 | Ellen |
@@ -75,6 +75,11 @@ Rev. 1.0 2021-10-30 - initial version
 | Delete a place from the itinerary   | 4 | 5 | Generate an itinerary, Display a list of suggested places | 4 | Jennie, Teddy |
 | See social distancing levels        | 5 | 2 | none | 5 | Ellen, Teddy |
 | Chatbot                             | 5 | 2 | none | 5 | Jennie |
+
+### Risk discussion:
+* The biggest risk is the story “Generate an itinerary”. This is the main feature of the project and a lot of other stories are dependent on this one. This is why we are going to focus a lot of effort and time early on this feature. Also, given the TA feedback, we decided to break down the user story into multiple ones so it can be more precise and detailed. It will also better pinpoint what may block in case of difficulties.
+
+* While the stories “See social distancing levels” and “Chatbot” are not dependent on others stories, we have to make sure that when implemented they will not break the other features. However, most of the app will work without these two features. This is why we will make sure the other stories are fully functional before working on them. It will be better to implement as early as possible naturally, but because they can be implemented “on top” of the others, they can be done after the core functionalities.
 
 ## Testing Plan
 We will test in an automated manner with the tools presented in class and practice sessions.
