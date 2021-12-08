@@ -11,6 +11,10 @@ Whether you are planning for a short break in between your business trip or for 
 * Rev. 1.1 2021-10-30 - revised version
   * Added explanation for each pages in the UI Requirements section
   * Break itinerary generation into parts and move login to sprint 3
+* Rev. 2.0 2021-12-08 - revised version
+  * Made change to the destination selection
+  * Broken down how to show places of interest
+  * Broken down how to generate an itinerary
 
 ## Customer
 For travelers and explorers who…
@@ -58,43 +62,78 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
     * The system tells the user that one of the input is invalid, then go back to step 1
 * Acceptance Tests:
   * Checks if the login worked
-  * Checks if the user is correctly redirected
 
-### Feature 2. Viewing locations (Sprint 3)
+### Feature 2. Log out (Sprint 3)
+* Primary Actor: Standard User
+* Preconditions:
+  * The user is logged in
+* Scenario:
+1. The user clicks the log out button
+2. The system asks if the user is sure of their choice
+3. The user confirms their choice
+4. The system logs out the user
+* Exceptions:
+  * 3.a. The user instead clicks the cancel button
+    * The user stays logged in and stays at the same page
+* Acceptance Tests:
+  * Checks if the log out worked
+
+### Feature 3. Search a destination on the map with the search bar (Sprint 3)
 * Primary Actor: Standard User
 * Preconditions:
 * Scenario:
-1. The anonymous user fills in the destination of their choice
-2. The system outputs locations at the destination along with the type of travel for each
+1. The user fills in the destination of their choice in the search bar
+2. The system shows the location on the map (Google Maps)
 * Exceptions:
-  * 2.a. The location is input is invalid
-    * The system tells the user that the corresponding input is invalid, then go back to step 1
 * Acceptance Tests:
-  * Checks if the input is invalid and properly sends an alert in that case
-  * Checks if the valid input generates locations along with the travel type
 
-### Feature 3. Generate an itinerary (Sprint 3)
+### Feature 4. Move around the map (Sprint 3)
 * Primary Actor: Standard User
 * Preconditions:
-  * The user must be connected
 * Scenario:
-1. The user chooses a location and a period
-2. The user chooses a type of travel (leisure, very active...)
-3. The system confirms the informations and make a list of suggested places
-4. The system generates a random itinerary based on that list of suggested places
-5. The system presents a list of places that might interest the user but was not included in the itinerary to the user
+1. The user drag and drop the map (Google Maps) to move around
 * Exceptions:
-  * 3.a The location or the period is incorrect
-    * The system informs the user of that issue, then go back to step 1
-  * 3.b The type of travel is incorrect
-    * The system informs the user of that issue, then go back to step 2
 * Acceptance Tests:
-  * Checks if the location and period is correctly sent
+
+### Feature 5. Show places of interest around the selected destination (Sprint 3)
+* Primary Actor: Standard User
+* Preconditions:
+  * A destination has been selected either by using the search bar or the map
+* Scenario:
+1. The system takes the coordinates of the destination
+2. The system search for a set of places of interest around the coordinates of the destination
+3. The system shows the set of places to the user
+* Exceptions:
+* Acceptance Tests:
+  * Checks if the selected destination is correctly sent
+  * Checks if the system properly show a list of places
+
+### Feature 6. Generate an itinerary (Sprint 3)
+* Primary Actor: Standard User
+* Preconditions:
+  * A set of places of interest around the desired locations has been shown
+* Scenario:
+1. The user chooses to generate an itinerary
+2. The system takes the sets of places and make a list of suggested places
+3. The system generates a random itinerary based on that list of suggested places
+* Exceptions:
+* Acceptance Tests:
   * Checks if the type of travel is correctly sent
-  * Checks if the system properly take a list of suggested places
   * Checks if the system properly make a random itinerary
 
-### Feature 4. Favorite the itinerary (Sprint 3)
+### Feature 7. Choose type of itinerary (Sprint 5)
+* Primary Actor: Standard User
+* Preconditions:
+  * A destination has been chosen
+* Scenario:
+1. The user chooses the type of the trip they want to do
+2. The system confirms the type of the trip
+3. The system filter the places of interest to show based on the choosen type
+* Exceptions:
+* Acceptance Tests:
+  * Checks if the system properly filter the places based on keywords
+
+### Feature 8. Favorite the itinerary (Sprint 4)
 * Primary Actor: Standard User
 * Preconditions:
   * The user must be connected
@@ -106,7 +145,7 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
 * Acceptance Tests:
   * Checks if the system properly saves the itinerary
 
-### Feature 5. Delete an itinerary (Sprint 3)
+### Feature 9. Delete an itinerary (Sprint 4)
 * Primary Actor: Standard User
 * Preconditions:
   * The user must be connected
@@ -123,7 +162,7 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
   * Checks if the system properly deletes the itinerary
   * Checks if the system does not delete the itinerary if the user cancels
 
-### Feature 6. Add a place to the itinerary (Sprint 4)
+### Feature 10. Add a place to the itinerary (Sprint 4)
 * Primary Actor: Standard User
 * Preconditions:
   * The user must be connected
@@ -143,7 +182,7 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
   * Checks if the modified itinerary is properly saved
   * Checks if the itinerary is not changed if the user cancels
 
-### Feature 7. Delete a place from the itinerary (Sprint 4)
+### Feature 11. Delete a place from the itinerary (Sprint 4)
 * Primary Actor: Standard User
 * Preconditions:
   * The user must be connected
@@ -163,7 +202,7 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
   * Checks if the modified itinerary is properly saved
   * Checks if the itinerary is not changed in case of cancelling
 
-### Feature 8. See social distancing levels (Sprint 5)
+### Feature 12. See social distancing levels (Sprint 5)
 * Primary Actor: Standard User
 * Preconditions:
   * The user must be connected
@@ -180,7 +219,7 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
   * Checks if the system properly shows the safety guidelines if they are found
   * Checks if the system properly shows the warning if it's not found
 
-### Feature 9. Chatbot (Sprint 5)
+### Feature 13. Chatbot (Sprint 5)
 * Primary Actor: Standard User
 * Preconditions:
   * The user must be connected
