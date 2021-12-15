@@ -241,20 +241,13 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
 ## User Interface Requirements
 ![Sprint1 UI](https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/Sprint1%20UI.png)
 
-### Login Page:
-This is the first page every user arrives at. If a user is not connected, then they have to log in on this page.
-If a user does not have login information, then they can click on the sign up link to go to the SignUp Page. Otherwise they can enter their login information (username + password) in the corresponding boxes and connect.
-
-### SignUp Page:
-This is the page where a user can make an account for the website. They need to enter an username, a password, confirm their password and their email. Once done, they confirm and should they have correctly entered their information, the account will be created.
-
-### Selection Page:
-If a user clicks on the “Get Started” button on the previous two pages, they will be redirected to this page.
-Here an user can select their destination, select their preferred type of travel and the dates of the trip. This is a mandatory step before generating an itinerary. Once they have chosen the details of their trip and confirm, it will redirect them to the Itinerary page.
+### Map Page:
+The user lands on this page.
+They can move around the map to see places of interest that will be displayed. They can click on the card to see a more detailed information along with a link to their website if available. An user is able to use the search bar to type in the location they want to go instead of just dragging the map around.
 
 ### Itinerary Page:
 This is where a user will have their itinerary generated and displayed.
-If it’s a newly generated itinerary, it will take the information chosen during the Selection page.
+If it’s a newly generated itinerary, it will take the coordinate of the choosen location and the places around it.
 If the user arrived at this page from the Favorites page, it will display whatever itinerary they have selected.
 At the side of the page, it will also display other suggestions/recommendations. The user can drag and drop whatever recommended activities they want from this list. Also, a user can delete an activity from their itinerary with the same drag and drop feature.
 A user can save the currently displayed itinerary if they are satisfied with it.
@@ -262,3 +255,9 @@ A user can save the currently displayed itinerary if they are satisfied with it.
 ### Favorites Page:
 This is the page where the favorite itineraries of the user are stored. The user can select one of their favorite itineraries to modify them. It will redirect the user to the Itinerary page.
 They can also simply delete an itinerary.
+
+### Login Page:
+If a user does not have login information, then they can click on the sign up link to go to the SignUp Page. Otherwise they can enter their login information (username + password) in the corresponding boxes and connect.
+
+### SignUp Page:
+This is the page where a user can make an account for the website. They need to enter an username, a password, confirm their password and their email. Once done, they confirm and should they have correctly entered their information, the account will be created.
