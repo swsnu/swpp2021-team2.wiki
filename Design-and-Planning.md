@@ -65,16 +65,19 @@ Rev. 1.0 2021-10-30 - initial version
 ### User Stories
 | Story                  | Difficulty (1-5) | Time (days) | Dependencies | Sprint | Division |
 |------------------------|------------------|-------------|--------------|--------|----------|
-| Logging in                          | 2 | 2 | none | 3 | Ellen |
-| Use API to get information          | 3 | 5 | Logging in | 3 | Ellen, Jennie, Teddy |
-| Generate an itinerary               | 5 | 5 | Logging in | 3 | Ellen, Jennie, Teddy |
-| Display a list of suggested places  | 4 | 4 | Generate an itinerary | 3 | Jennie |
-| Favorite the itinerary              | 1 | 2 | Generate an itinerary | 4 | Teddy |
-| Delete an itinerary                 | 1 | 2 | Generate an itinerary | 4 | Ellen |
-| Add a place to the itinerary        | 4 | 5 | Generate an itinerary, Display a list of suggested places | 4 | Ellen, Jennie |
-| Delete a place from the itinerary   | 4 | 5 | Generate an itinerary, Display a list of suggested places | 4 | Jennie, Teddy |
-| See social distancing levels        | 5 | 2 | none | 5 | Ellen, Teddy |
-| Chatbot                             | 5 | 2 | none | 5 | Jennie |
+| Logging in                                               | 2 | 2 | none                    | 3 | Ellen |
+| Log out                                                  | 2 | 2 | Logging in              | 3 | Teddy |
+| Search a destination on the map with the search bar      | 2 | 3 | none                    | 3 | Jennie |
+| Move around the map                                      | 2 | 3 | none                    | 3 | Ellen |
+| Show places of interest around the selected destination  | 3 | 4 | Generate an itinerary   | 3 | Jennie |
+| Generate an itinerary                                    | 5 | 5 | Show places of interest | 3 | Ellen, Jennie, Teddy |
+| Choose type of itinerary                                 | 2 | 3 | none                    | 5 | Jennie |
+| Favorite the itinerary                                   | 1 | 2 | Generate an itinerary   | 4 | Teddy |
+| Delete an itinerary                                      | 1 | 2 | Generate an itinerary   | 4 | Teddy |
+| Add a place to the itinerary                             | 4 | 4 | Generate an itinerary   | 4 | Ellen, Jennie |
+| Delete a place from the itinerary                        | 4 | 4 | Generate an itinerary   | 4 | Jennie, Teddy |
+| See social distancing levels                             | 5 | 4 | none                    | 5 | Ellen, Teddy |
+| Chatbot                                                  | 5 | 4 | none                    | 5 | Jennie |
 
 ### Risk discussion:
 * The biggest risk is the story “Generate an itinerary”. This is the main feature of the project and a lot of other stories are dependent on this one. This is why we are going to focus a lot of effort and time early on this feature. Also, given the TA feedback, we decided to break down the user story into multiple ones so it can be more precise and detailed. It will also better pinpoint what may block in case of difficulties.
