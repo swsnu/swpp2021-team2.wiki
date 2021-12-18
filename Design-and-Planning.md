@@ -1,38 +1,39 @@
 # Smart Travel
 Design and Planning Document
 <br>
-10/30/2021, version 1.0
+12/15/2021, version 2.0
 
 ## System Architecture
 <img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/system_architecture_2.png" width="50%" height="50%">
 
 ## Document Revision History
 Rev. 1.0 2021-10-30 - initial version
+Rev. 2.0 2021-12-15
 
 ## Design Details
 ### Model
 <img src = "https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/UML%20Diagram.png" width="50%" height="50%">
 
 ### View
-1. `Login page (/login/)`
-   * logging in with the user account
-   * If a user clicks ‘Log in’ button -> moves to 2. Selection page
+1. `Header`
+   * header block will always be on the top of the page
+   * clicks 'Map' -> Redirect to the map page
+   * clicks 'Itinerary' -> Redirect to the itinerary page
+   * clicks 'Favorites' -> Redirect to favorite page
+   * search bar -> Type in the destination you want to go
 
-2. `Header`
-   * Header block will always be on the top of the page.
-   * clicks logo or 'login' or home -> Redirect to home page
-   * clicks 'Itinerary' -> Redirect to the selection page
-   * clicks 'Favoties' -> Redirect to favorites page
-
-3. `Home (/login/)`
-   * clicks 'Get Started' -> Redirect to the selection page
-
-4. `Select (/select/)`
-   * search destination
-   * choose type of travel
-   * choose start date
-   * choose end date
+2. `Map (/map/)`
+   * move around the map
+   * see places of interest
+   * filter the type of places of interest
    * clicks 'Generate Itinerary' -> Redirect to the itinerary page
+
+3. `Login page (/login/)`
+   * logging in with the user account
+   * if a user clicks ‘Log in’ button -> moves to 2. Map page
+
+4. `Signup page (/signup/)`
+   * sign up the user with the infos they inputted
 
 5. `Itinerary (/itinerary/:itinerary_id/)`
    * view start and end date
@@ -50,12 +51,13 @@ Rev. 1.0 2021-10-30 - initial version
    * view recommendations
 
 ### Backend Design
-| API                    | GET | POST | PUT | DELETE |
-|------------------------|-----|------|-----|--------|
+| API                             | GET | POST | PUT | DELETE |
+|---------------------------------|-----|------|-----|--------|
+| `/api/map/`                     | Get locations list | Create new itinerary | Update position | X |
 | `/api/login/`                   | X | Log in | X | X |
-| `/api/select/`                  | Get location list | Create new itinerary | X | X |
+| `/api/signup/`                  | X | Sign up | X | X |
 | `/api/itinerary/:itinerary_id/` | Get specified itinerary and itinerary list | X | Edit specified itinerary | Delete specified itinerary |
-| `/api/favorites/`               | Get itinerary list | X | Edit itinerary list | Delete specified itinerary |
+| `/api/favorites/`               | Get favorited itineraries | X | Edit favorited intineraries | Delete specified itinerary |
 
 ## Implementation Plan
 * The generation of an itinerary is a pivotal point for the project. This is why we want to implement it as early as possible. This is the very basic functionality for making this application. After that, we plan on implementing the possibilities of modifying the itineraries. This is when the Favorites Page will be needed.
