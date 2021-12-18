@@ -239,7 +239,7 @@ While all the websites aid in planning for travel, Smart Travel differs from thi
   * Checks if the chatbot properly shows exceptions messages
 
 ## User Interface Requirements
-![Sprint1 UI](https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/Sprint1%20UI.png)
+![Sprint1 UI](https://github.com/swsnu/swpp2021-team2/blob/main/ui_pics/UI%202.0.png)
 
 ### Map Page:
 The user lands on this page.
